@@ -4,29 +4,30 @@ My journey learning Data Structures and Algorithms using C++.
 
 ## Progress
 
-### Day 01 — C++ Fundamentals
+# DSA in C++
 
-**Topics covered**
-- Variables and data types
-- Arithmetic operations
-- User input and output
-- Functions and return values
-- Vectors
-- Modulo and integer division
-- Conditional reasoning
-- Introductory loops
+Learning and practising Data Structures and Algorithms using C++.
 
-**LeetCode Practice**
+This repository contains my solutions to programming problems, along with the concepts and approaches I learn along the way.
 
-| Problem | Number | Status |
-|---|---:|---|
-| Add Two Integers | 2235 | Solved |
-| Convert the Temperature | 2469 | Solved |
-| Smallest Even Multiple | 2413 | Solved |
-| Subtract the Product and Sum of Digits | 1281 | Solved |
-| Calculate Delayed Arrival Time | 2651 | Solved |
+## Progress
 
-Some problems required hints, debugging and corrections. The objective is to understand the reasoning behind each solution rather than merely obtain an accepted submission.
+| Day | Problems Solved |
+|:---:|:---:|
+| Day 01 | 5 |
+| Day 02 | 5 |
+| **Total** | **10** |
+
+## Structure
+
+```text
+DSA-in-CPP/
+├── Day-01/
+├── Day-02/
+└── README.md
+```
+
+More problems, concepts and progress will be added as I go.
 
 ## Long-term Goal
 
